@@ -62,3 +62,50 @@ footer {
 footer a {
   color: #e8d5b9;
 }
+
+form label {
+    display: inline-block;
+    min-width: 120px;
+    margin-bottom: 12px;
+}
+
+input[type="text"],
+input[type="number"],
+select,
+textarea {
+    padding: 8px;
+    border: 1px; solid #c9b79c;
+    border-radius: 6px;
+    font-family: inherit;
+}
+
+button {
+    background-color: #6f4e37;
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #4e3626;
+}
+
+img {
+    border-radius: 8px;
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 600px) {
+    main {
+        padding: 12px;
+}
+
+nav a {
+    display: block;
+    margin: 8px 0;
+}
+}
