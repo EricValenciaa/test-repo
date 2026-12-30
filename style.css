@@ -137,3 +137,14 @@ nav a {
 #total {
   color: #6f4e37
 }
+
+#daftar-pesanan li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#daftar-pesanan li button {
+  padding: 4px 12px;
+  font-size: 14px;
+}
