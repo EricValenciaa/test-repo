@@ -39,3 +39,20 @@ tombolTambah.addEventListener("click", function () {
   total = total + subtotal;
   teksTotal.textContent = formatRupiah(total);
 });
+
+const formPesan = document.getElementById("form-pesan");
+const inputNama = document.getElementById("nama");
+
+formPesan.addEventListener("submit", function (event) {
+  if (total === 0) {
+    alert("Pesanan masih kosong. Tambahkan menu dulu.");
+    return;
+  }
+
+  alert(
+    "Terimakasih, " +
+      inputNama.value +
+      "! Total pesananmu Rp " +
+      formatRupiah(total),
+  );
+});
